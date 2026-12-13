@@ -1,0 +1,14 @@
+.local/
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+.pytest_cache/
+*.pt
+*.pth
+runs/
+.idea/
+.vscode/
+AGENTS.md
+CLAUDE.md
+GEMINI.md
