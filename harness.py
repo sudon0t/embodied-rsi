@@ -2,6 +2,14 @@ from collections import defaultdict
 from statistics import mean
 
 
+def signals(feedback):
+    failures = feedback['failures']
+    stuck = sum(failures.get(key, 0) for key in ('loop', 'collision', 'miss'))
+    total = feedback['wins'] + sum(failures.values())
+    return {'hard': feedback['levels']['4'] - feedback['levels']['13'],
+            'replay': stuck / total - .5}
+
+
 def propose(group, parent, feedback, history, rng):
     if group in 'AB':
         return 'fixed', parent.copy(), {}
@@ -13,16 +21,13 @@ def propose(group, parent, feedback, history, rng):
                 choices[field + ('+' if sign > 0 else '-')] = dict(parent, **{field: value})
     if group == 'C':
         return choose(choices, {key: 0 for key in choices}, rng)
-    failures = feedback['failures']
-    stuck = sum(failures.get(key, 0) for key in ('loop', 'collision', 'miss'))
-    signals = {'hard': feedback['levels']['4'] - feedback['levels']['13'],
-               'replay': stuck / max(1, sum(failures.values())) - .5}
+    diagnostic = signals(feedback)
     gains = defaultdict(list)
     for record in history:
-        gains[record['action']].append(record['gain'])
+        gains[record['action']].append(record['paired_gain'])
     scores = {}
     for action in choices:
-        prior = signals[action[:-1]] * (1 if action.endswith('+') else -1)
+        prior = diagnostic[action[:-1]] * (1 if action.endswith('+') else -1)
         scores[action] = ((0 if group == 'E' else .1 * prior) +
                           (0 if group == 'F' else mean(gains[action] or [0])))
     return choose(choices, scores, rng)

@@ -15,6 +15,10 @@ class Scene:
     goal: tuple
     walls: frozenset
 
+    @property
+    def layout(self):
+        return self.goal, self.walls
+
     def blocked(self, pos):
         return pos in self.walls or not all(0 <= coord < SIZE for coord in pos)
 
@@ -73,13 +77,13 @@ def generate(rng: Random, obstacles: int) -> Scene:
 
 def suite(seed, count, excluded=(), densities=(4, 13)):
     rng = Random(seed)
-    seen = set(excluded)
+    seen = {scene.layout for scene in excluded}
     scenes = []
     while len(scenes) < count:
         scene = generate(rng, densities[len(scenes) % len(densities)])
-        if scene not in seen:
+        if scene.layout not in seen:
             scenes.append(scene)
-            seen.add(scene)
+            seen.add(scene.layout)
     return scenes
 
 
