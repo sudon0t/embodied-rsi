@@ -46,7 +46,9 @@ def audit(folder, state, plan, group, seed, checkpoints):
     config = state['config']
     history = state['history']
     count = len(plan['layouts']['dev'])
-    require(config['group'] == group and config['seed'] == seed and
+    require(config['group'] == group and config['seed'] == seed and config['checkpoint'] == 'latest.pt' and
+            config['dev_seed'] == plan['layout_seeds']['dev'] and
+            config['diagnostics_seed'] == plan['layout_seeds']['diagnostic'] and
             config['experiment'] == study_id(plan) and config['source_sha256'] == plan['source_sha256'] and
             config['reserved_count'] == len(plan['layouts']['iid']) + len(plan['layouts']['ood']) and
             config['dev_count'] == count and config['diagnostic_count'] == len(plan['layouts']['diagnostic'])
@@ -105,10 +107,7 @@ def audit(folder, state, plan, group, seed, checkpoints):
     updates = sum(item['updates'] for item in training)
     require(queries == config['query_cap'] and updates == config['update_cap'], folder)
     if checkpoints:
-        saved = torch.load(folder / config['checkpoint'], map_location='cpu', weights_only=True)
-        model = policy('cpu')
-        model.load_state_dict(saved['weights'])
-        require(weights_hash(model) == weights and json.loads(json.dumps(saved['state'])) == state, folder)
+        load_checkpoint(folder, state)
     return rows, dict(group=group, seed=seed, initial=state['initial']['wins'], wins=best['wins'],
                       success=best['success'], accepts=version, late=sum(row['accepted'] for row in rows[1:]),
                       declines=sum(row['gain'] < 0 for row in rows), queries=queries, updates=updates,
@@ -116,17 +115,24 @@ def audit(folder, state, plan, group, seed, checkpoints):
                       collisions=best['collision'], invalid=best['invalid'], timeout=best['timeout'])
 
 
-def summarize(source, output, checkpoints=False):
-    plan = json.loads(PLAN.read_text(encoding='utf8'))
-    verify(plan, partitions())
-    groups = plan['stages']['controls']
-    seeds = plan['seeds']
+def load_checkpoint(folder, state):
+    saved = torch.load(folder / 'latest.pt', map_location='cpu', weights_only=True)
+    model = policy('cpu')
+    model.load_state_dict(saved['weights'])
+    require(weights_hash(model) == state['weights_sha256'] and
+            json.loads(json.dumps(saved['state'])) == state, folder)
+    return model.eval()
+
+
+def audit_runs(source, plan, groups, checkpoints=False):
     rounds, runs, runtimes = [], [], set()
-    for seed in seeds:
+    states = {}
+    for seed in plan['seeds']:
         baseline = None
         for group in groups:
             folder = source / f'{group}-{seed}'
             state = json.loads((folder / 'log.json').read_text(encoding='utf8'))
+            states[group, seed] = state
             initial = (state['warmup'], state['initial'], state['random_wins'])
             if baseline is None:
                 baseline = initial
@@ -136,6 +142,15 @@ def summarize(source, output, checkpoints=False):
             rounds.extend(records)
             runs.append(final)
     require(len(runtimes) == 1, 'mixed runtimes')
+    return states, rounds, runs
+
+
+def summarize(source, output, checkpoints=False):
+    plan = json.loads(PLAN.read_text(encoding='utf8'))
+    verify(plan, partitions())
+    groups = plan['stages']['controls']
+    seeds = plan['seeds']
+    _, rounds, runs = audit_runs(source, plan, groups, checkpoints)
     scores = {(item['group'], item['seed']): item['success'] for item in runs}
     pairs = []
     for left, right in ['DC', 'DB', 'BA', 'DA']:
