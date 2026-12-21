@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="674" viewBox="0 0 1140 674">
+<title>Task success  /  selected policies</title>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, sans-serif">
+<text x="30" y="39" fill="#183145" font-size="24" text-anchor="start" font-weight="700">Task success  /  selected policies</text>
+<text x="30" y="67" fill="#50687b" font-size="15" text-anchor="start" font-weight="400">Mean ± sample SD across five training seeds. Development was used for selection; IID and OOD were held out.</text>
+<rect x="20" y="240" width="1090" height="36" rx="2" fill="#e7f5f2"/>
+<text x="30" y="149" fill="#183145" font-size="15" text-anchor="start" font-weight="400">A   Fixed</text>
+<text x="30" y="187" fill="#183145" font-size="15" text-anchor="start" font-weight="400">B   Replay</text>
+<text x="30" y="225" fill="#183145" font-size="15" text-anchor="start" font-weight="400">C   Random</text>
+<text x="30" y="263" fill="#183145" font-size="15" text-anchor="start" font-weight="700">D   Feedback</text>
+<text x="30" y="301" fill="#183145" font-size="15" text-anchor="start" font-weight="400">E   No diagnosis</text>
+<text x="30" y="339" fill="#183145" font-size="15" text-anchor="start" font-weight="400">F   No history</text>
+<text x="200" y="107" fill="#315f9c" font-size="16" text-anchor="start" font-weight="700">Development</text>
+<polyline fill="none" stroke="#d9e3e9" stroke-width="1" points="200.00,124.00 200.00,357.00" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="200" y="377" fill="#50687b" font-size="12" text-anchor="middle" font-weight="400">0%</text>
+<polyline fill="none" stroke="#d9e3e9" stroke-width="1" points="250.00,124.00 250.00,357.00" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="250" y="377" fill="#50687b" font-size="12" text-anchor="middle" font-weight="400">25%</text>
+<polyline fill="none" stroke="#d9e3e9" stroke-width="1" points="300.00,124.00 300.00,357.00" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="300" y="377" fill="#50687b" font-size="12" text-anchor="middle" font-weight="400">50%</text>
+<polyline fill="none" stroke="#d9e3e9" stroke-width="1" points="350.00,124.00 350.00,357.00" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="350" y="377" fill="#50687b" font-size="12" text-anchor="middle" font-weight="400">75%</text>
+<polyline fill="none" stroke="#d9e3e9" stroke-width="1" points="400.00,124.00 400.00,357.00" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="400" y="377" fill="#50687b" font-size="12" text-anchor="middle" font-weight="400">100%</text>
+<polyline fill="none" stroke="#315f9c" stroke-width="2.5" points="283.85,144.00 326.15,144.00" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="305.00" cy="144.00" r="5" fill="#315f9c"/>
+<text x="418" y="149" fill="#315f9c" font-size="14" text-anchor="start" font-weight="400">52.50%</text>
+<polyline fill="none" stroke="#315f9c" stroke-width="2.5" points="317.30,182.00 344.58,182.00" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="330.94" cy="182.00" r="5" fill="#315f9c"/>
+<text x="418" y="187" fill="#315f9c" font-size="14" text-anchor="start" font-weight="400">65.47%</text>
+<polyline fill="none" stroke="#315f9c" stroke-width="2.5" points="307.74,220.00 334.13,220.00" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="320.94" cy="220.00" r="5" fill="#315f9c"/>
+<text x="418" y="225" fill="#315f9c" font-size="14" text-anchor="start" font-weight="400">60.47%</text>
+<polyline fill="none" stroke="#315f9c" stroke-width="2.5" points="340.01,258.00 350.61,258.00" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="345.31" cy="258.00" r="5" fill="#315f9c"/>
+<text x="418" y="263" fill="#315f9c" font-size="14" text-anchor="start" font-weight="700">72.66%</text>
+<polyline fill="none" stroke="#315f9c" stroke-width="2.5" points="299.58,296.00 331.67,296.00" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="315.62" cy="296.00" r="5" fill="#315f9c"/>
+<text x="418" y="301" fill="#315f9c" font-size="14" text-anchor="start" font-weight="400">57.81%</text>
+<polyline fill="none" stroke="#315f9c" stroke-width="2.5" points="321.00,334.00 354.00,334.00" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="337.50" cy="334.00" r="5" fill="#315f9c"/>
+<text x="418" y="339" fill="#315f9c" font-size="14" text-anchor="start" font-weight="400">68.75%</text>
+<text x="510" y="107" fill="#00756c" font-size="16" text-anchor="start" font-weight="700">IID · 4 / 13 walls</text>
+<polyline fill="none" stroke="#d9e3e9" stroke-width="1" points="510.00,124.00 510.00,357.00" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="510" y="377" fill="#50687b" font-size="12" text-anchor="middle" font-weight="400">0%</text>
+<polyline fill="none" stroke="#d9e3e9" stroke-width="1" points="560.00,124.00 560.00,357.00" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="560" y="377" fill="#50687b" font-size="12" text-anchor="middle" font-weight="400">25%</text>
+<polyline fill="none" stroke="#d9e3e9" stroke-width="1" points="610.00,124.00 610.00,357.00" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="610" y="377" fill="#50687b" font-size="12" text-anchor="middle" font-weight="400">50%</text>
+<polyline fill="none" stroke="#d9e3e9" stroke-width="1" points="660.00,124.00 660.00,357.00" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="660" y="377" fill="#50687b" font-size="12" text-anchor="middle" font-weight="400">75%</text>
+<polyline fill="none" stroke="#d9e3e9" stroke-width="1" points="710.00,124.00 710.00,357.00" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="710" y="377" fill="#50687b" font-size="12" text-anchor="middle" font-weight="400">100%</text>
+<polyline fill="none" stroke="#00756c" stroke-width="2.5" points="594.07,144.00 629.05,144.00" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="611.56" cy="144.00" r="5" fill="#00756c"/>
+<text x="728" y="149" fill="#00756c" font-size="14" text-anchor="start" font-weight="400">50.78%</text>
+<polyline fill="none" stroke="#00756c" stroke-width="2.5" points="631.42,182.00 658.58,182.00" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="645.00" cy="182.00" r="5" fill="#00756c"/>
+<text x="728" y="187" fill="#00756c" font-size="14" text-anchor="start" font-weight="400">67.50%</text>
+<polyline fill="none" stroke="#00756c" stroke-width="2.5" points="619.90,220.00 648.69,220.00" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="634.30" cy="220.00" r="5" fill="#00756c"/>
+<text x="728" y="225" fill="#00756c" font-size="14" text-anchor="start" font-weight="400">62.15%</text>
+<polyline fill="none" stroke="#00756c" stroke-width="2.5" points="659.08,258.00 666.86,258.00" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="662.97" cy="258.00" r="5" fill="#00756c"/>
+<text x="728" y="263" fill="#00756c" font-size="14" text-anchor="start" font-weight="700">76.48%</text>
+<polyline fill="none" stroke="#00756c" stroke-width="2.5" points="619.27,296.00 642.91,296.00" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="631.09" cy="296.00" r="5" fill="#00756c"/>
+<text x="728" y="301" fill="#00756c" font-size="14" text-anchor="start" font-weight="400">60.55%</text>
+<polyline fill="none" stroke="#00756c" stroke-width="2.5" points="640.90,334.00 670.66,334.00" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="655.78" cy="334.00" r="5" fill="#00756c"/>
+<text x="728" y="339" fill="#00756c" font-size="14" text-anchor="start" font-weight="400">72.89%</text>
+<text x="820" y="107" fill="#b34c1e" font-size="16" text-anchor="start" font-weight="700">OOD · 18 walls</text>
+<polyline fill="none" stroke="#d9e3e9" stroke-width="1" points="820.00,124.00 820.00,357.00" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="820" y="377" fill="#50687b" font-size="12" text-anchor="middle" font-weight="400">0%</text>
+<polyline fill="none" stroke="#d9e3e9" stroke-width="1" points="870.00,124.00 870.00,357.00" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="870" y="377" fill="#50687b" font-size="12" text-anchor="middle" font-weight="400">25%</text>
+<polyline fill="none" stroke="#d9e3e9" stroke-width="1" points="920.00,124.00 920.00,357.00" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="920" y="377" fill="#50687b" font-size="12" text-anchor="middle" font-weight="400">50%</text>
+<polyline fill="none" stroke="#d9e3e9" stroke-width="1" points="970.00,124.00 970.00,357.00" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="970" y="377" fill="#50687b" font-size="12" text-anchor="middle" font-weight="400">75%</text>
+<polyline fill="none" stroke="#d9e3e9" stroke-width="1" points="1020.00,124.00 1020.00,357.00" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1020" y="377" fill="#50687b" font-size="12" text-anchor="middle" font-weight="400">100%</text>
+<polyline fill="none" stroke="#b34c1e" stroke-width="2.5" points="922.16,144.00 937.99,144.00" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="930.08" cy="144.00" r="5" fill="#b34c1e"/>
+<text x="1038" y="149" fill="#b34c1e" font-size="14" text-anchor="start" font-weight="400">55.04%</text>
+<polyline fill="none" stroke="#b34c1e" stroke-width="2.5" points="929.13,182.00 946.18,182.00" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="937.66" cy="182.00" r="5" fill="#b34c1e"/>
+<text x="1038" y="187" fill="#b34c1e" font-size="14" text-anchor="start" font-weight="400">58.83%</text>
+<polyline fill="none" stroke="#b34c1e" stroke-width="2.5" points="918.80,220.00 938.70,220.00" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="928.75" cy="220.00" r="5" fill="#b34c1e"/>
+<text x="1038" y="225" fill="#b34c1e" font-size="14" text-anchor="start" font-weight="400">54.37%</text>
+<polyline fill="none" stroke="#b34c1e" stroke-width="2.5" points="944.21,258.00 955.01,258.00" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="949.61" cy="258.00" r="5" fill="#b34c1e"/>
+<text x="1038" y="263" fill="#b34c1e" font-size="14" text-anchor="start" font-weight="700">64.80%</text>
+<polyline fill="none" stroke="#b34c1e" stroke-width="2.5" points="915.44,296.00 937.37,296.00" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="926.41" cy="296.00" r="5" fill="#b34c1e"/>
+<text x="1038" y="301" fill="#b34c1e" font-size="14" text-anchor="start" font-weight="400">53.20%</text>
+<polyline fill="none" stroke="#b34c1e" stroke-width="2.5" points="935.65,334.00 952.16,334.00" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="943.91" cy="334.00" r="5" fill="#b34c1e"/>
+<text x="1038" y="339" fill="#b34c1e" font-size="14" text-anchor="start" font-weight="400">61.95%</text>
+<text x="30" y="424" fill="#183145" font-size="18" text-anchor="start" font-weight="700">Paired IID differences  /  percentage points</text>
+<text x="30" y="451" fill="#50687b" font-size="14" text-anchor="start" font-weight="400">Same seed, same layouts. Positive values favor the first method.</text>
+<text x="282" y="482" fill="#50687b" font-size="13" text-anchor="middle" font-weight="400">11</text>
+<text x="407" y="482" fill="#50687b" font-size="13" text-anchor="middle" font-weight="400">23</text>
+<text x="532" y="482" fill="#50687b" font-size="13" text-anchor="middle" font-weight="400">47</text>
+<text x="657" y="482" fill="#50687b" font-size="13" text-anchor="middle" font-weight="400">71</text>
+<text x="782" y="482" fill="#50687b" font-size="13" text-anchor="middle" font-weight="400">97</text>
+<text x="907" y="482" fill="#50687b" font-size="13" text-anchor="middle" font-weight="400">MEAN</text>
+<text x="1032" y="482" fill="#50687b" font-size="13" text-anchor="middle" font-weight="400">SD</text>
+<text x="30" y="507" fill="#183145" font-size="14" text-anchor="start" font-weight="700">D-C</text>
+<text x="282" y="507" fill="#00756c" font-size="14" text-anchor="middle" font-weight="400">+18.55</text>
+<text x="407" y="507" fill="#00756c" font-size="14" text-anchor="middle" font-weight="400">+7.23</text>
+<text x="532" y="507" fill="#00756c" font-size="14" text-anchor="middle" font-weight="400">+11.52</text>
+<text x="657" y="507" fill="#00756c" font-size="14" text-anchor="middle" font-weight="400">+9.77</text>
+<text x="782" y="507" fill="#00756c" font-size="14" text-anchor="middle" font-weight="400">+24.61</text>
+<text x="907" y="507" fill="#00756c" font-size="14" text-anchor="middle" font-weight="700">+14.34</text>
+<text x="1032" y="507" fill="#50687b" font-size="14" text-anchor="middle" font-weight="400">7.12</text>
+<text x="30" y="533" fill="#183145" font-size="14" text-anchor="start" font-weight="700">D-E</text>
+<text x="282" y="533" fill="#00756c" font-size="14" text-anchor="middle" font-weight="400">+18.55</text>
+<text x="407" y="533" fill="#00756c" font-size="14" text-anchor="middle" font-weight="400">+18.16</text>
+<text x="532" y="533" fill="#00756c" font-size="14" text-anchor="middle" font-weight="400">+12.50</text>
+<text x="657" y="533" fill="#00756c" font-size="14" text-anchor="middle" font-weight="400">+5.86</text>
+<text x="782" y="533" fill="#00756c" font-size="14" text-anchor="middle" font-weight="400">+24.61</text>
+<text x="907" y="533" fill="#00756c" font-size="14" text-anchor="middle" font-weight="700">+15.94</text>
+<text x="1032" y="533" fill="#50687b" font-size="14" text-anchor="middle" font-weight="400">7.08</text>
+<text x="30" y="559" fill="#183145" font-size="14" text-anchor="start" font-weight="700">D-F</text>
+<text x="282" y="559" fill="#50687b" font-size="14" text-anchor="middle" font-weight="400">0.00</text>
+<text x="407" y="559" fill="#50687b" font-size="14" text-anchor="middle" font-weight="400">0.00</text>
+<text x="532" y="559" fill="#50687b" font-size="14" text-anchor="middle" font-weight="400">0.00</text>
+<text x="657" y="559" fill="#50687b" font-size="14" text-anchor="middle" font-weight="400">0.00</text>
+<text x="782" y="559" fill="#00756c" font-size="14" text-anchor="middle" font-weight="400">+17.97</text>
+<text x="907" y="559" fill="#00756c" font-size="14" text-anchor="middle" font-weight="700">+3.59</text>
+<text x="1032" y="559" fill="#50687b" font-size="14" text-anchor="middle" font-weight="400">8.04</text>
+<text x="30" y="585" fill="#183145" font-size="14" text-anchor="start" font-weight="700">D-B</text>
+<text x="282" y="585" fill="#00756c" font-size="14" text-anchor="middle" font-weight="400">+17.77</text>
+<text x="407" y="585" fill="#00756c" font-size="14" text-anchor="middle" font-weight="400">+14.65</text>
+<text x="532" y="585" fill="#b34c1e" font-size="14" text-anchor="middle" font-weight="400">-1.37</text>
+<text x="657" y="585" fill="#00756c" font-size="14" text-anchor="middle" font-weight="400">+3.91</text>
+<text x="782" y="585" fill="#00756c" font-size="14" text-anchor="middle" font-weight="400">+9.96</text>
+<text x="907" y="585" fill="#00756c" font-size="14" text-anchor="middle" font-weight="700">+8.98</text>
+<text x="1032" y="585" fill="#50687b" font-size="14" text-anchor="middle" font-weight="400">7.80</text>
+<text x="30" y="611" fill="#183145" font-size="14" text-anchor="start" font-weight="700">B-A</text>
+<text x="282" y="611" fill="#00756c" font-size="14" text-anchor="middle" font-weight="400">+0.78</text>
+<text x="407" y="611" fill="#00756c" font-size="14" text-anchor="middle" font-weight="400">+22.07</text>
+<text x="532" y="611" fill="#00756c" font-size="14" text-anchor="middle" font-weight="400">+29.10</text>
+<text x="657" y="611" fill="#00756c" font-size="14" text-anchor="middle" font-weight="400">+8.40</text>
+<text x="782" y="611" fill="#00756c" font-size="14" text-anchor="middle" font-weight="400">+23.24</text>
+<text x="907" y="611" fill="#00756c" font-size="14" text-anchor="middle" font-weight="700">+16.72</text>
+<text x="1032" y="611" fill="#50687b" font-size="14" text-anchor="middle" font-weight="400">11.70</text>
+<text x="30" y="637" fill="#183145" font-size="14" text-anchor="start" font-weight="700">D-A</text>
+<text x="282" y="637" fill="#00756c" font-size="14" text-anchor="middle" font-weight="400">+18.55</text>
+<text x="407" y="637" fill="#00756c" font-size="14" text-anchor="middle" font-weight="400">+36.72</text>
+<text x="532" y="637" fill="#00756c" font-size="14" text-anchor="middle" font-weight="400">+27.73</text>
+<text x="657" y="637" fill="#00756c" font-size="14" text-anchor="middle" font-weight="400">+12.30</text>
+<text x="782" y="637" fill="#00756c" font-size="14" text-anchor="middle" font-weight="400">+33.20</text>
+<text x="907" y="637" fill="#00756c" font-size="14" text-anchor="middle" font-weight="700">+25.70</text>
+<text x="1032" y="637" fill="#50687b" font-size="14" text-anchor="middle" font-weight="400">10.15</text>
+</g></svg>

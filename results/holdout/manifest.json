@@ -1,0 +1,9 @@
+{
+  "study": "cca5d9b27e0437b6f601ae3913571ed8ab36fcd186657242ebddbbab5782df2e",
+  "evaluator": "589a484331bd19a05af9cfbc17620b0ecbb325a2ff52d3346e4592119b4a30af",
+  "git_base": "3ef650612c7c5083a7e1919c1c1cdaca57bd5274",
+  "python": "3.10.21",
+  "torch": "2.14.1+cpu",
+  "hardware": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+  "threads": 1
+}
